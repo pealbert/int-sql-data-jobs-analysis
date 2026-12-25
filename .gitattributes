@@ -1,0 +1,10 @@
+# Default text normalization
+* text=auto
+
+# SQL scripts
+*.sql text eol=lf
+
+# Datasets and database dumps (Git LFS)
+*.csv filter=lfs diff=lfs merge=lfs -text
+*.parquet filter=lfs diff=lfs merge=lfs -text
+contoso_100k.sql filter=lfs diff=lfs merge=lfs -text
